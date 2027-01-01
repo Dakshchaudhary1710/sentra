@@ -1,0 +1,16 @@
+.dashboard-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #000000;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  padding: 32px;
+  background-color: #000000;
+  color: #ededed;
+  overflow-x: hidden;
+}

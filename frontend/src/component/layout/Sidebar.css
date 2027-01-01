@@ -14,7 +14,10 @@
   margin-bottom: 40px;
   color: #ffffff;
 }
-
+.sidebar-item {
+  display: block;
+  text-decoration: none;
+}
 .sidebar-section {
   margin-bottom: 32px;
 }
