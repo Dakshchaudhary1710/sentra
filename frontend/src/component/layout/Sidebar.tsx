@@ -36,6 +36,18 @@ export default function Sidebar() {
           </NavLink>
           ))}
         </div>
+          <div className="account">
+  <div className="account-avatar">DC</div>
+
+  <div className="account-info">
+    <p className="account-name">Daksh Chaudhary</p>
+    <p className="account-email">daksh@example.com</p>
+  </div>
+
+  <button className="account-menu">
+    ⋯
+  </button>
+</div>
       </div>
     </div>
   );

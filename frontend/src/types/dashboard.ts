@@ -4,9 +4,9 @@ export interface DashboardOverview {
   down: number;
   avgLatencyMs: number;
   overallUptimePct: number;
-
+  
   activeMonitors: number;
-  pausedMonitors: number;
+  
 }
 
 export interface ResponseTimePoint {
