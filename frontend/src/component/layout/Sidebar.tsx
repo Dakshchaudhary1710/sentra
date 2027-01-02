@@ -18,7 +18,14 @@ const menuItem: MenuItem[] = [
 export default function Sidebar() {
   return (
     <div className="sidebar">
-      <div className="sidebar-title">Sentra</div>
+  <div className="sidebar-title">
+  <img
+    src="/sentra-icon.svg"
+    alt="Sentra"
+    className="sidebar-logo"
+  />
+  <span>Sentra</span>
+</div>
 
       <div className="sidebar-section">
         <p className="sidebar-heading">WORKSPACE</p>

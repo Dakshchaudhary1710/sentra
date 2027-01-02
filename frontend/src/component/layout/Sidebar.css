@@ -8,12 +8,22 @@
 }
 
 .sidebar-title {
-  font-size: 30px;
-  font-weight: 700;
-  letter-spacing: -1px;
-  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 20px 16px;
+
   color: #ffffff;
-  margin-left: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.sidebar-logo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
 }
 .sidebar-item {
   display: block;
