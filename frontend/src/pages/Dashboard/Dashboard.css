@@ -1,0 +1,12 @@
+.dashboard-top{
+  height: 210px;
+  background-color: aquamarine;
+}
+.dashboard-middle{
+  height: 330px;
+  background-color: rgb(208, 218, 214);
+}
+.dashboard-bottom{
+  height: 210px;
+  background-color: bisque;
+}
