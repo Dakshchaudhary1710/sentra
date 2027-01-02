@@ -1,0 +1,33 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="sentra-gradient" x1="10" y1="10" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18D99A"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    d="M80 17H38C29 17 24 21 19 28L12 38C8 44 11 50 18 50H38"
+    stroke="url(#sentra-gradient)"
+    stroke-width="11"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M20 83H62C71 83 76 79 81 72L88 62C92 56 89 50 82 50H62"
+    stroke="url(#sentra-gradient)"
+    stroke-width="11"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M34 50H43L49 40L56 62L64 45L69 50H76"
+    stroke="#18D99A"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
